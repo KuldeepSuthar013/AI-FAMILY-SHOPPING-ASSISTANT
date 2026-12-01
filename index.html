@@ -7,7 +7,10 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@500;700&family=Noto+Sans+Devanagari:wght@500;700;800&family=Noto+Sans+Gujarati:wght@500;700&family=Noto+Sans+Gurmukhi:wght@500;700&family=Noto+Sans+Kannada:wght@500;700&family=Noto+Sans+Malayalam:wght@500;700&family=Noto+Sans+Tamil:wght@500;700&family=Noto+Sans+Telugu:wght@500;700&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@500;700&family=Noto+Sans+Devanagari:wght@500;700;800&family=Noto+Sans+Gujarati:wght@500;700&family=Noto+Sans+Gurmukhi:wght@500;700&family=Noto+Sans+Kannada:wght@500;700&family=Noto+Sans+Malayalam:wght@500;700&family=Noto+Sans+Tamil:wght@500;700&family=Noto+Sans+Telugu:wght@500;700&display=swap"
+    rel="stylesheet"
+  />
   <style>
     :root {
       --bg-ivory: #FAF8F4;
@@ -23,12 +26,20 @@
     body {
       background-color: var(--bg-ivory);
       color: var(--ink-charcoal);
-      font-family: 'Inter', 'Noto Sans Devanagari', 'Noto Sans Bengali', 'Noto Sans Gujarati', 'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans Kannada', 'Noto Sans Malayalam', 'Noto Sans Gurmukhi', sans-serif;
+      font-family: 'Inter', 'Noto Sans Devanagari', 'Noto Sans Bengali', 'Noto Sans Gujarati',
+        'Noto Sans Tamil', 'Noto Sans Telugu', 'Noto Sans Kannada', 'Noto Sans Malayalam',
+        'Noto Sans Gurmukhi', sans-serif;
     }
 
     @keyframes micPulseRing {
-      0% { transform: scale(1); opacity: 0.45; }
-      100% { transform: scale(1.42); opacity: 0; }
+      0% {
+        transform: scale(1);
+        opacity: 0.45;
+      }
+      100% {
+        transform: scale(1.42);
+        opacity: 0;
+      }
     }
 
     .mic-pulse-active {
@@ -36,8 +47,13 @@
     }
 
     @keyframes waveMotion {
-      0%, 100% { transform: scaleY(0.35); }
-      50% { transform: scaleY(1); }
+      0%,
+      100% {
+        transform: scaleY(0.35);
+      }
+      50% {
+        transform: scaleY(1);
+      }
     }
 
     .wave-bar-live {
@@ -61,9 +77,11 @@
       width: 6px;
       height: 6px;
     }
+
     ::-webkit-scrollbar-track {
       background: #F3EFE6;
     }
+
     ::-webkit-scrollbar-thumb {
       background: #D6D3D1;
       border-radius: 999px;
@@ -81,7 +99,11 @@
       <div class="flex items-center gap-3">
         <div class="w-11 h-11 rounded-2xl bg-[#15803D] text-white flex items-center justify-center shadow-xs shrink-0">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z" />
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z"
+            />
           </svg>
         </div>
         <div>
@@ -94,12 +116,15 @@
         </div>
       </div>
 
-      <!-- Right Controls: Language Dropdown + Guardrail Pill + Global Mute -->
+      <!-- Right Controls: Language Selector + Guardrail Pill + Global Mute -->
       <div class="flex flex-wrap items-center gap-2.5">
-        <!-- 10 Indian Languages Selector -->
         <div class="flex items-center gap-1.5 bg-[#FAF8F4] border border-stone-300 rounded-full px-3 py-1.5">
           <svg class="w-4 h-4 text-[#15803D] shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 21l5.25-11.25L21 21m-9-3h7.5M3 5.621a48.474 48.474 0 016-.371m0 0c1.12 0 2.233.038 3.334.114M9 5.25V3m3.334 2.364C11.176 10.658 7.69 15.08 3 17.502m9.334-12.138c.896.061 1.785.147 2.666.257m-4.589 8.495a18.023 18.023 0 01-3.827-5.802" />
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M10.5 21l5.25-11.25L21 21m-9-3h7.5M3 5.621a48.474 48.474 0 016-.371m0 0c1.12 0 2.233.038 3.334.114M9 5.25V3m3.334 2.364C11.176 10.658 7.69 15.08 3 17.502m9.334-12.138c.896.061 1.785.147 2.666.257m-4.589 8.495a18.023 18.023 0 01-3.827-5.802"
+            />
           </svg>
           <select
             id="languageSelect"
@@ -120,15 +145,17 @@
           </select>
         </div>
 
-        <!-- Family Guardrail Badge -->
         <div class="hidden xl:flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-amber-50 border border-amber-300 text-[#B45309] text-xs font-bold">
           <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"
+            />
           </svg>
           <span id="uiGuardrailPill">₹1,000 से अधिक या दवा पर परिवार अनुमति</span>
         </div>
 
-        <!-- Speaker On / Voice Muted Toggle -->
         <button
           id="muteToggleBtn"
           type="button"
@@ -138,7 +165,11 @@
         >
           <span id="muteIcon">
             <svg class="w-5 h-5 text-[#15803D]" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z"
+              />
             </svg>
           </span>
           <span id="uiMuteLabel">आवाज़ चालू</span>
@@ -165,7 +196,11 @@
           class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-[#F3EFE6] hover:bg-stone-200 text-stone-800 border border-stone-300 flex items-center gap-1.5 cursor-pointer transition"
         >
           <svg class="w-4 h-4 text-[#15803D]" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99"
+            />
           </svg>
           <span id="uiReplayBtn">दोबारा सुनें</span>
         </button>
@@ -182,7 +217,7 @@
           </span>
         </div>
         <p id="assistantSpeechText" class="text-lg sm:text-xl font-bold leading-relaxed text-[#1C1917]">
-          “नमस्ते! मैं आपका AI Family Shopping Assistant हूँ। बोलिए किस सामान की कीमत देखनी है या कौन सा ऐप खोलना है?”
+          “नमस्ते! मैं आपका AI Family Shopping Assistant हूँ। बोलिए किस सामान की कीमत देखनी है या कार्ट में जोड़ना है?”
         </p>
       </div>
 
@@ -200,7 +235,11 @@
               aria-label="Microphone"
             >
               <svg class="w-10 h-10 sm:w-11 sm:h-11" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z" />
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z"
+                />
               </svg>
             </button>
           </div>
@@ -257,9 +296,7 @@
             <p id="uiQuickChipsTitle" class="text-xs font-extrabold uppercase tracking-wider text-stone-500 mb-2">
               त्वरित आदेश सुझाव (एक टैप में आज़माएं):
             </p>
-            <div id="quickChipsContainer" class="flex flex-wrap gap-2">
-              <!-- Populated dynamically by active language -->
-            </div>
+            <div id="quickChipsContainer" class="flex flex-wrap gap-2"></div>
           </div>
         </div>
       </div>
@@ -273,7 +310,11 @@
         <div class="flex items-start gap-4">
           <div class="w-12 h-12 rounded-2xl bg-white text-[#15803D] flex items-center justify-center shrink-0">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+              />
             </svg>
           </div>
           <div>
@@ -355,9 +396,7 @@
           </div>
 
           <!-- 5 Platform Cards -->
-          <div id="platformCardsGrid" class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <!-- Rendered dynamically -->
-          </div>
+          <div id="platformCardsGrid" class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
         </section>
 
         <!-- Plain Everyday Household Items Shelf -->
@@ -371,9 +410,7 @@
             </p>
           </div>
 
-          <div id="catalogGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <!-- Rendered dynamically -->
-          </div>
+          <div id="catalogGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
         </section>
       </div>
 
@@ -384,7 +421,11 @@
             <div class="flex items-center gap-3">
               <div class="w-11 h-11 rounded-2xl bg-green-100 text-[#15803D] flex items-center justify-center shrink-0">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 00-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 00-16.536-1.84M7.5 14.25L5.106 5.272M6 20.25a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm12.75 0a.75.75 0 11-1.5 0 .75.75 0 011.5 0z" />
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 00-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 00-16.536-1.84M7.5 14.25L5.106 5.272M6 20.25a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm12.75 0a.75.75 0 11-1.5 0 .75.75 0 011.5 0z"
+                  />
                 </svg>
               </div>
               <div>
@@ -414,9 +455,7 @@
           </div>
 
           <!-- Cart Items -->
-          <div id="cartItemsContainer" class="mt-4 space-y-3 max-h-[320px] overflow-y-auto pr-1">
-            <!-- Rendered dynamically -->
-          </div>
+          <div id="cartItemsContainer" class="mt-4 space-y-3 max-h-[320px] overflow-y-auto pr-1"></div>
 
           <!-- Family Admin Approval Guardrail (> ₹1,000 or Fever Medicine) -->
           <div id="approvalGuardrailCard" class="hidden mt-4 rounded-2xl border-2 border-[#B45309] bg-amber-50 p-4 space-y-3">
@@ -490,10 +529,12 @@
   </div>
 
   <!-- =======================================================================
-       APPLICATION LOGIC (10 INDIAN LANGUAGES, EVERYDAY CATALOG, 5 PLATFORMS)
+       APPLICATION LOGIC (10 INDIAN LANGUAGES, VOICE-TO-CART, LOCALSTORAGE)
        ======================================================================= -->
   <script>
-    // 1. 10-LANGUAGE LOCALIZATION PACK (PURE NATIVE LANGUAGES — ZERO HINGLISH)
+    const STORAGE_KEY = 'ai_family_shopping_assistant_v1';
+
+    // 1. PURE 10-LANGUAGE LOCALIZATION PACK (ZERO HINGLISH)
     const I18N = {
       hi: {
         locale: 'hi-IN',
@@ -505,12 +546,13 @@
         stateListening: '● सुन रहा हूँ...',
         stateComparing: '● 5 प्लेटफॉर्म तुलना',
         stateAdded: '● कार्ट में जोड़ा गया',
+        stateRemoved: '● कार्ट से हटाया गया',
         stateApproval: '● परिवार अनुमति आवश्यक',
         stateOpening: '● ऐप खुल रहा है...',
         replayBtn: 'दोबारा सुनें',
         assistantHeader: 'सहायक का उत्तर',
         speakingTag: '🔊 बोल रहा है...',
-        greeting: 'नमस्ते! मैं आपका AI Family Shopping Assistant हूँ। बोलिए किस सामान की कीमत देखनी है या कौन सा ऐप खोलना है?',
+        greeting: 'नमस्ते! मैं आपका AI Family Shopping Assistant हूँ। बोलिए किस सामान की कीमत देखनी है या कार्ट में जोड़ना है?',
         micPrompt: 'बोलिए, क्या चाहिए?',
         micListeningPrompt: 'सुन रहा हूँ... रोकने के लिए दबाएं',
         micSub: 'माइक दबाएं या नीचे दिए सुझाव चुनें',
@@ -522,11 +564,12 @@
         quickChipsTitle: 'त्वरित आदेश सुझाव (एक टैप में आज़माएं):',
         chips: [
           { label: 'गेहूं का आटा 5 किलो की कीमत क्या है?', cmd: 'गेहूं का आटा 5 किलो की कीमत क्या है?' },
-          { label: 'दूध 1 लीटर और ब्रेड कार्ट में जोड़ें', cmd: 'दूध 1 लीटर और ब्रेड कार्ट में जोड़ें' },
+          { label: 'दूध कार्ट में जोड़ो', cmd: 'दूध कार्ट में जोड़ो' },
+          { label: '2 गेहूं का आटा जोड़ो', cmd: '2 गेहूं का आटा जोड़ो' },
+          { label: 'दूध हटा दो', cmd: 'दूध हटा दो' },
           { label: 'Zepto खोलें', cmd: 'Zepto खोलें' },
-          { label: 'सबसे सस्ता खोलें', cmd: 'सबसे सस्ता खोलें' },
           { label: 'ऑर्डर की पुष्टि करें', cmd: 'ऑर्डर की पुष्टि करें' },
-          { label: 'रुकें / रद्द करें', cmd: 'रुकें' }
+          { label: 'रुकें', cmd: 'रुकें' }
         ],
         compareKicker: '5 प्लेटफॉर्म की सीधी कीमत तुलना',
         bestRecLabel: 'सबसे किफायती विकल्प',
@@ -553,15 +596,16 @@
         stopBtn: 'रुकें',
         confirmCheckoutBtn: 'पुष्टि करें और ऐप खोलें →',
         pendingApprovalBtn: 'अनुमति प्रतीक्षित',
-        bannerTitle: 'ऑर्डर तैयार है — प्लेटफॉर्म कार्ट खोलें',
+        bannerTitle: 'ऑर्डर तैयार — प्लेटफॉर्म कार्ट खोलें',
         bannerDesc: 'सीधे प्लेटफॉर्म पर जाकर अपना असली ऑर्डर पूरा करें।',
         bannerOpenBtn: 'प्लेटफॉर्म खोलें →',
         bannerResetBtn: 'बंद करें',
         msgStopped: 'ठीक है, रुक गया हूँ। बताइए अब क्या करना है?',
-        msgUnclear: 'क्षमा करें, स्पष्ट समझ नहीं आया। कृपया दोबारा बोलें, जैसे गेहूं का आटा, दूध, तूर दाल या चावल की कीमत पूछें।',
+        msgUnclear: 'क्षमा करें, स्पष्ट समझ नहीं आया। कृपया गेहूं का आटा, दूध, तूर दाल या चावल बोलें।',
         msgCartCleared: 'ठीक है, कार्ट खाली कर दिया गया है। बताइए अब क्या मंगवाना है?',
         msgEmptyCart: 'कार्ट अभी खाली है। कृपया पहले कोई सामान जोड़ें।',
-        msgApproved: 'परिवार प्रमुख की अनुमति मिल गई है। अब आप पुष्टि करें और ऐप खोलें दबा सकते हैं।'
+        msgApproved: 'परिवार प्रमुख की अनुमति मिल गई है। अब आप पुष्टि करें और ऐप खोलें दबा सकते हैं।',
+        msgItemNotInCart: 'यह सामान कार्ट में नहीं मिला।'
       },
       en: {
         locale: 'en-IN',
@@ -573,12 +617,13 @@
         stateListening: '● Listening...',
         stateComparing: '● Comparing 5 Platforms',
         stateAdded: '● Added to Cart',
+        stateRemoved: '● Removed from Cart',
         stateApproval: '● Family Approval Required',
         stateOpening: '● Opening Platform...',
         replayBtn: 'Listen Again',
         assistantHeader: 'Assistant Reply',
         speakingTag: '🔊 Speaking...',
-        greeting: 'Namaste! I am your AI Family Shopping Assistant. Tell me which household item you want to compare or which store you want to open.',
+        greeting: 'Namaste! I am your AI Family Shopping Assistant. Ask for a price, add items to your cart by voice, or open a store.',
         micPrompt: 'Speak, what do you need?',
         micListeningPrompt: 'Listening... Tap to stop',
         micSub: 'Tap the microphone or select a quick suggestion below',
@@ -590,11 +635,12 @@
         quickChipsTitle: 'Quick Command Suggestions (One-Tap):',
         chips: [
           { label: 'What is the price of Wheat Flour 5 kg?', cmd: 'What is the price of Wheat Flour 5 kg?' },
-          { label: 'Add Milk 1 L and Bread to cart', cmd: 'Add Milk 1 L and Bread to cart' },
+          { label: 'Add milk to cart', cmd: 'Add milk to cart' },
+          { label: 'Add 2 wheat flour to cart', cmd: 'Add 2 wheat flour to cart' },
+          { label: 'Remove milk', cmd: 'Remove milk' },
           { label: 'Open Zepto', cmd: 'Open Zepto' },
-          { label: 'Open best value store', cmd: 'Open best value store' },
           { label: 'Confirm order', cmd: 'Confirm order' },
-          { label: 'Stop / Cancel', cmd: 'Stop' }
+          { label: 'Stop', cmd: 'Stop' }
         ],
         compareKicker: 'Live 5-Platform Price Comparison',
         bestRecLabel: 'Best Value Recommendation',
@@ -626,10 +672,11 @@
         bannerOpenBtn: 'Open Store →',
         bannerResetBtn: 'Close',
         msgStopped: 'Understood, I have stopped. Tell me what you would like to do next.',
-        msgUnclear: 'Sorry, I did not catch that clearly. Please ask again for items like Wheat Flour, Milk, Toor Dal, or Rice.',
+        msgUnclear: 'Sorry, I did not catch that clearly. Please ask about items like Wheat Flour, Milk, Toor Dal, or Rice.',
         msgCartCleared: 'The family cart has been cleared. Tell me what you need next.',
         msgEmptyCart: 'Your cart is currently empty. Please add an item first.',
-        msgApproved: 'Family Admin approval granted. You can now tap Confirm and Open Store.'
+        msgApproved: 'Family Admin approval granted. You can now tap Confirm and Open Store.',
+        msgItemNotInCart: 'That item was not found in your cart.'
       },
       mr: {
         locale: 'mr-IN',
@@ -641,12 +688,13 @@
         stateListening: '● ऐकत आहे...',
         stateComparing: '● 5 प्लॅटफॉर्म तुलना',
         stateAdded: '● कार्टमध्ये जोडले',
+        stateRemoved: '● कार्टमधून काढले',
         stateApproval: '● कुटुंब प्रमुख परवानगी आवश्यक',
         stateOpening: '● अ‍ॅप उघडत आहे...',
         replayBtn: 'पुन्हा ऐका',
         assistantHeader: 'सहाय्यकाचे उत्तर',
         speakingTag: '🔊 बोलत आहे...',
-        greeting: 'नमस्कार! मी तुमचा AI Family Shopping Assistant आहे. कोणत्या वस्तूची किंमत तपासायची आहे ते सांगा.',
+        greeting: 'नमस्कार! मी तुमचा AI Family Shopping Assistant आहे. कोणती वस्तू कार्टमध्ये जोडायची किंवा किंमत तपासायची आहे ते सांगा.',
         micPrompt: 'बोला, काय हवे आहे?',
         micListeningPrompt: 'ऐकत आहे... थांबवण्यासाठी दाबा',
         micSub: 'माइक दाबा किंवा खालील पर्याय निवडा',
@@ -658,11 +706,12 @@
         quickChipsTitle: 'झटपट आदेश सूचना:',
         chips: [
           { label: 'गव्हाचे पीठ 5 किलोची किंमत काय आहे?', cmd: 'गव्हाचे पीठ 5 किलोची किंमत काय आहे?' },
-          { label: 'दूध 1 लिटर आणि ब्रेड कार्टमध्ये जोडा', cmd: 'दूध 1 लिटर आणि ब्रेड कार्टमध्ये जोडा' },
+          { label: 'दूध कार्टमध्ये जोडा', cmd: 'दूध कार्टमध्ये जोडा' },
+          { label: '2 गव्हाचे पीठ जोडा', cmd: '2 गव्हाचे पीठ जोडा' },
+          { label: 'दूध काढून टाका', cmd: 'दूध काढून टाका' },
           { label: 'Zepto उघडा', cmd: 'Zepto उघडा' },
-          { label: 'सर्वात स्वस्त उघडा', cmd: 'सर्वात स्वस्त उघडा' },
           { label: 'ऑर्डर निश्चित करा', cmd: 'ऑर्डर निश्चित करा' },
-          { label: 'थांबा / रद्द करा', cmd: 'थांबा' }
+          { label: 'थांबा', cmd: 'थांबा' }
         ],
         compareKicker: '5 प्लॅटफॉर्मची थेट किंमत तुलना',
         bestRecLabel: 'सर्वोत्तम पर्याय',
@@ -694,10 +743,11 @@
         bannerOpenBtn: 'प्लॅटफॉर्म उघडा →',
         bannerResetBtn: 'बंद करा',
         msgStopped: 'ठीक आहे, मी थांबलो आहे. पुढे काय करायचे ते सांगा.',
-        msgUnclear: 'क्षमस्व, नीट समजले नाही. कृपया गव्हाचे पीठ, दूध, तूर डाळ किंवा तांदूळ यांची किंमत विचारा.',
+        msgUnclear: 'क्षमस्व, नीट समजले नाही. कृपया गव्हाचे पीठ, दूध, तूर डाळ किंवा तांदूळ बोला.',
         msgCartCleared: 'कार्ट रिकामे केले आहे. पुढे काय मागवायचे ते सांगा.',
         msgEmptyCart: 'कार्ट सध्या रिकामे आहे. कृपया आधी वस्तू जोडा.',
-        msgApproved: 'कुटुंब प्रमुखांची परवानगी मिळाली आहे. आता तुम्ही ऑर्डर निश्चित करू शकता.'
+        msgApproved: 'कुटुंब प्रमुखांची परवानगी मिळाली आहे. आता तुम्ही ऑर्डर निश्चित करू शकता.',
+        msgItemNotInCart: 'ही वस्तू कार्टमध्ये सापडली नाही.'
       },
       gu: {
         locale: 'gu-IN',
@@ -709,12 +759,13 @@
         stateListening: '● સાંભળી રહ્યો છું...',
         stateComparing: '● 5 પ્લેટફોર્મ સરખામણી',
         stateAdded: '● કાર્ટમાં ઉમેરાયું',
+        stateRemoved: '● કાર્ટમાંથી દૂર કર્યું',
         stateApproval: '● પરિવારની મંજૂરી જરૂરી',
         stateOpening: '● એપ ખુલી રહી છે...',
         replayBtn: 'ફરી સાંભળો',
         assistantHeader: 'સહાયકનો જવાબ',
         speakingTag: '🔊 બોલી રહ્યો છે...',
-        greeting: 'નમસ્તે! હું તમારો AI Family Shopping Assistant છું. કઈ વસ્તુની કિંમત જોવી છે તે બોલો.',
+        greeting: 'નમસ્તે! હું તમારો AI Family Shopping Assistant છું. કઈ વસ્તુ કાર્ટમાં ઉમેરવી છે અથવા કિંમત જોવી છે તે બોલો.',
         micPrompt: 'બોલો, શું જોઈએ છે?',
         micListeningPrompt: 'સાંભળી રહ્યો છું... રોકવા માટે દબાવો',
         micSub: 'માઈક દબાવો અથવા નીચેના સૂચન પસંદ કરો',
@@ -726,11 +777,12 @@
         quickChipsTitle: 'ઝડપી આદેશ સૂચનો:',
         chips: [
           { label: 'ઘઉંનો લોટ 5 કિલોની કિંમત શું છે?', cmd: 'ઘઉંનો લોટ 5 કિલોની કિંમત શું છે?' },
-          { label: 'દૂધ 1 લિટર અને બ્રેડ કાર્ટમાં ઉમેરો', cmd: 'દૂધ 1 લિટર અને બ્રેડ કાર્ટમાં ઉમેરો' },
+          { label: 'દૂધ કાર્ટમાં ઉમેરો', cmd: 'દૂધ કાર્ટમાં ઉમેરો' },
+          { label: '2 ઘઉંનો લોટ ઉમેરો', cmd: '2 ઘઉંનો લોટ ઉમેરો' },
+          { label: 'દૂધ દૂર કરો', cmd: 'દૂધ દૂર કરો' },
           { label: 'Zepto ખોલો', cmd: 'Zepto ખોલો' },
-          { label: 'સૌથી સસ્તું ખોલો', cmd: 'સૌથી સસ્તું ખોલો' },
           { label: 'ઓર્ડર કન્ફર્મ કરો', cmd: 'ઓર્ડર કન્ફર્મ કરો' },
-          { label: 'રોકો / રદ કરો', cmd: 'રોકો' }
+          { label: 'રોકો', cmd: 'રોકો' }
         ],
         compareKicker: '5 પ્લેટફોર્મની સીધી કિંમત સરખામણી',
         bestRecLabel: 'શ્રેષ્ઠ વિકલ્પ',
@@ -762,10 +814,11 @@
         bannerOpenBtn: 'પ્લેટફોર્મ ખોલો →',
         bannerResetBtn: 'બંધ કરો',
         msgStopped: 'ઠીક છે, હું રોકાઈ ગયો છું. હવે શું કરવું તે જણાવો.',
-        msgUnclear: 'માફ કરશો, સ્પષ્ટ સમજાયું નહીં. કૃપા કરીને ઘઉંનો લોટ, દૂધ, તુવેર દાળ અથવા ચોખાની કિંમત પૂછો.',
+        msgUnclear: 'માફ કરશો, સ્પષ્ટ સમજાયું નહીં. કૃપા કરીને ઘઉંનો લોટ, દૂધ, તુવેર દાળ અથવા ચોખા બોલો.',
         msgCartCleared: 'કાર્ટ ખાલી કરી દીધું છે. હવે શું મંગાવવું છે તે જણાવો.',
         msgEmptyCart: 'કાર્ટ ખાલી છે. કૃપા કરીને પહેલા વસ્તુ ઉમેરો.',
-        msgApproved: 'પરિવારની મંજૂરી મળી ગઈ છે. હવે તમે ઓર્ડર કન્ફર્મ કરી શકો છો.'
+        msgApproved: 'પરિવારની મંજૂરી મળી ગઈ છે. હવે તમે ઓર્ડર કન્ફર્મ કરી શકો છો.',
+        msgItemNotInCart: 'આ વસ્તુ કાર્ટમાં મળી નથી.'
       },
       bn: {
         locale: 'bn-IN',
@@ -777,12 +830,13 @@
         stateListening: '● শুনছি...',
         stateComparing: '● ৫টি প্ল্যাটফর্ম তুলনা',
         stateAdded: '● কার্টে যোগ হয়েছে',
+        stateRemoved: '● কার্ট থেকে সরানো হয়েছে',
         stateApproval: '● পরিবারের অনুমতি প্রয়োজন',
         stateOpening: '● অ্যাপ খুলছে...',
         replayBtn: 'আবার শুনুন',
         assistantHeader: 'সহায়কের উত্তর',
         speakingTag: '🔊 বলছে...',
-        greeting: 'নমস্কার! আমি আপনার AI Family Shopping Assistant। কোন জিনিসের দাম দেখতে চান বা কোন অ্যাপ খুলতে চান বলুন।',
+        greeting: 'নমস্কার! আমি আপনার AI Family Shopping Assistant। কোন জিনিস কার্টে যোগ করতে চান বা দাম দেখতে চান বলুন।',
         micPrompt: 'বলুন, কী লাগবে?',
         micListeningPrompt: 'শুনছি... থামাতে চাপুন',
         micSub: 'মাইক চাপুন বা নিচের পরামর্শ বেছে নিন',
@@ -794,11 +848,12 @@
         quickChipsTitle: 'দ্রুত নির্দেশ পরামর্শ:',
         chips: [
           { label: 'গমের আটা ৫ কেজির দাম কত?', cmd: 'গমের আটা ৫ কেজির দাম কত?' },
-          { label: 'দুধ ১ লিটার ও পাউরুটি কার্টে যোগ করুন', cmd: 'দুধ ১ লিটার ও পাউরুটি কার্টে যোগ করুন' },
+          { label: 'দুধ কার্টে যোগ করুন', cmd: 'দুধ কার্টে যোগ করুন' },
+          { label: '২ গমের আটা যোগ করুন', cmd: '২ গমের আটা যোগ করুন' },
+          { label: 'দুধ সরান', cmd: 'দুধ সরান' },
           { label: 'Zepto খুলুন', cmd: 'Zepto খুলুন' },
-          { label: 'সবচেয়ে সস্তা খুলুন', cmd: 'সবচেয়ে সস্তা খুলুন' },
           { label: 'অর্ডার নিশ্চিত করুন', cmd: 'অর্ডার নিশ্চিত করুন' },
-          { label: 'থামুন / বাতিল করুন', cmd: 'থামুন' }
+          { label: 'থামুন', cmd: 'থামুন' }
         ],
         compareKicker: '৫টি প্ল্যাটফর্মের সরাসরি দাম তুলনা',
         bestRecLabel: 'সেরা সাশ্রয়ী বিকল্প',
@@ -830,10 +885,11 @@
         bannerOpenBtn: 'প্ল্যাটফর্ম খুলুন →',
         bannerResetBtn: 'বন্ধ করুন',
         msgStopped: 'ঠিক আছে, থেমে গেছি। এরপর কী করতে হবে বলুন।',
-        msgUnclear: 'দুঃখিত, পরিষ্কার বুঝতে পারিনি। অনুগ্রহ করে গমের আটা, দুধ, মসুর বা অড়হর ডাল কিংবা চালের দাম জিজ্ঞাসা করুন।',
+        msgUnclear: 'দুঃখিত, পরিষ্কার বুঝতে পারিনি। অনুগ্রহ করে গমের আটা, দুধ, অড়হর ডাল বা চাল বলুন।',
         msgCartCleared: 'কার্ট খালি করা হয়েছে। এরপর কী আনতে হবে বলুন।',
         msgEmptyCart: 'কার্ট খালি আছে। আগে একটি পণ্য যোগ করুন।',
-        msgApproved: 'পরিবারের অনুমতি পাওয়া গেছে। এখন আপনি অর্ডার নিশ্চিত করতে পারেন।'
+        msgApproved: 'পরিবারের অনুমতি পাওয়া গেছে। এখন আপনি অর্ডার নিশ্চিত করতে পারেন।',
+        msgItemNotInCart: 'এই পণ্যটি কার্টে পাওয়া যায়নি।'
       },
       ta: {
         locale: 'ta-IN',
@@ -845,12 +901,13 @@
         stateListening: '● கேட்கிறேன்...',
         stateComparing: '● 5 தளங்கள் ஒப்பீடு',
         stateAdded: '● கூடையில் சேர்க்கப்பட்டது',
+        stateRemoved: '● கூடையிலிருந்து நீக்கப்பட்டது',
         stateApproval: '● குடும்ப அனுமதி தேவை',
         stateOpening: '● செயலி திறக்கிறது...',
         replayBtn: 'மீண்டும் கேளுங்கள்',
         assistantHeader: 'உதவியாளர் பதில்',
         speakingTag: '🔊 பேசுகிறது...',
-        greeting: 'வணக்கம்! நான் உங்கள் AI Family Shopping Assistant. எந்தப் பொருளின் விலையைப் பார்க்க வேண்டும் என்று சொல்லுங்கள்.',
+        greeting: 'வணக்கம்! நான் உங்கள் AI Family Shopping Assistant. எந்தப் பொருளைக் கூடையில் சேர்க்க வேண்டும் அல்லது விலையைப் பார்க்க வேண்டும் என்று சொல்லுங்கள்.',
         micPrompt: 'பேசுங்கள், என்ன வேண்டும்?',
         micListeningPrompt: 'கேட்கிறேன்... நிறுத்த அழுத்தவும்',
         micSub: 'மைக்கை அழுத்தவும் அல்லது கீழே உள்ள பரிந்துரையைத் தேர்ந்தெடுக்கவும்',
@@ -862,11 +919,12 @@
         quickChipsTitle: 'விரைவு கட்டளை பரிந்துரைகள்:',
         chips: [
           { label: 'கோதுமை மாவு 5 கிலோ விலை என்ன?', cmd: 'கோதுமை மாவு 5 கிலோ விலை என்ன?' },
-          { label: 'பால் 1 லிட்டர் மற்றும் ரொட்டி சேர்க்கவும்', cmd: 'பால் 1 லிட்டர் மற்றும் ரொட்டி சேர்க்கவும்' },
+          { label: 'பால் கூடையில் சேர்க்கவும்', cmd: 'பால் கூடையில் சேர்க்கவும்' },
+          { label: '2 கோதுமை மாவு சேர்க்கவும்', cmd: '2 கோதுமை மாவு சேர்க்கவும்' },
+          { label: 'பால் நீக்கவும்', cmd: 'பால் நீக்கவும்' },
           { label: 'Zepto திறக்கவும்', cmd: 'Zepto திறக்கவும்' },
-          { label: 'மிகக் குறைந்த விலையைத் திறக்கவும்', cmd: 'மிகக் குறைந்த விலையைத் திறக்கவும்' },
           { label: 'ஆர்டரை உறுதி செய்', cmd: 'ஆர்டரை உறுதி செய்' },
-          { label: 'நிறுத்து / ரத்து செய்', cmd: 'நிறுத்து' }
+          { label: 'நிறுத்து', cmd: 'நிறுத்து' }
         ],
         compareKicker: '5 தளங்களின் நேரடி விலை ஒப்பீடு',
         bestRecLabel: 'சிறந்த தேர்வு',
@@ -898,10 +956,11 @@
         bannerOpenBtn: 'தளத்தைத் திற →',
         bannerResetBtn: 'மூடு',
         msgStopped: 'சரி, நிறுத்திவிட்டேன். அடுத்து என்ன செய்ய வேண்டும் என்று சொல்லுங்கள்.',
-        msgUnclear: 'மன்னிக்கவும், தெளிவாகப் புரியவில்லை. கோதுமை மாவு, பால், துவரம் பருப்பு அல்லது அரிசி விலையைக் கேளுங்கள்.',
+        msgUnclear: 'மன்னிக்கவும், தெளிவாகப் புரியவில்லை. கோதுமை மாவு, பால், துவரம் பருப்பு அல்லது அரிசி என்று சொல்லுங்கள்.',
         msgCartCleared: 'கூடை காலி செய்யப்பட்டது. அடுத்து என்ன வேண்டும் என்று சொல்லுங்கள்.',
         msgEmptyCart: 'கூடை காலியாக உள்ளது. முதலில் ஒரு பொருளைச் சேர்க்கவும்.',
-        msgApproved: 'குடும்ப அனுமதி கிடைத்துவிட்டது. இப்போது ஆர்டரை உறுதி செய்யலாம்.'
+        msgApproved: 'குடும்ப அனுமதி கிடைத்துவிட்டது. இப்போது ஆர்டரை உறுதி செய்யலாம்.',
+        msgItemNotInCart: 'அந்தப் பொருள் கூடையில் இல்லை.'
       },
       te: {
         locale: 'te-IN',
@@ -913,12 +972,13 @@
         stateListening: '● వింటున్నాను...',
         stateComparing: '● 5 ప్లాట్‌ఫారమ్‌ల పోలిక',
         stateAdded: '● కార్ట్‌లో చేర్చబడింది',
+        stateRemoved: '● కార్ట్ నుండి తొలగించబడింది',
         stateApproval: '● కుటుంబ అనుమతి అవసరం',
         stateOpening: '● యాప్ తెరుచుకుంటోంది...',
         replayBtn: 'మళ్లీ వినండి',
         assistantHeader: 'సహాయకుడి సమాధానం',
         speakingTag: '🔊 మాట్లాడుతోంది...',
-        greeting: 'నమస్కారం! నేను మీ AI Family Shopping Assistant ని. ఏ వస్తువు ధర చూడాలో లేదా ఏ యాప్ తెరవాలో చెప్పండి.',
+        greeting: 'నమస్కారం! నేను మీ AI Family Shopping Assistant ని. ఏ వస్తువు కార్ట్‌లో చేర్చాలో లేదా ధర చూడాలో చెప్పండి.',
         micPrompt: 'చెప్పండి, ఏమి కావాలి?',
         micListeningPrompt: 'వింటున్నాను... ఆపడానికి నొక్కండి',
         micSub: 'మైక్ నొక్కండి లేదా కింది సూచనలను ఎంచుకోండి',
@@ -930,11 +990,12 @@
         quickChipsTitle: 'త్వరిత ఆదేశ సూచనలు:',
         chips: [
           { label: 'గోధుమ పిండి 5 కిలోల ధర ఎంత?', cmd: 'గోధుమ పిండి 5 కిలోల ధర ఎంత?' },
-          { label: 'పాలు 1 లీటరు మరియు బ్రెడ్ కార్ట్‌లో చేర్చండి', cmd: 'పాలు 1 లీటరు మరియు బ్రెడ్ కార్ట్‌లో చేర్చండి' },
+          { label: 'పాలు కార్ట్‌లో చేర్చండి', cmd: 'పాలు కార్ట్‌లో చేర్చండి' },
+          { label: '2 గోధుమ పిండి చేర్చండి', cmd: '2 గోధుమ పిండి చేర్చండి' },
+          { label: 'పాలు తొలగించండి', cmd: 'పాలు తొలగించండి' },
           { label: 'Zepto తెరవండి', cmd: 'Zepto తెరవండి' },
-          { label: 'అత్యంత తక్కువ ధర యాప్ తెరవండి', cmd: 'అత్యంత తక్కువ ధర యాప్ తెరవండి' },
           { label: 'ఆర్డర్ నిర్ధారించండి', cmd: 'ఆర్డర్ నిర్ధారించండి' },
-          { label: 'ఆపండి / రద్దు చేయండి', cmd: 'ఆపండి' }
+          { label: 'ఆపండి', cmd: 'ఆపండి' }
         ],
         compareKicker: '5 ప్లాట్‌ఫారమ్‌ల ప్రత్యక్ష ధర పోలిక',
         bestRecLabel: 'ఉత్తమ ఎంపిక',
@@ -966,10 +1027,11 @@
         bannerOpenBtn: 'ప్లాట్‌ఫారమ్ తెరవండి →',
         bannerResetBtn: 'మూసివేయండి',
         msgStopped: 'సరే, ఆగిపోయాను. తర్వాత ఏమి చేయాలో చెప్పండి.',
-        msgUnclear: 'క్షమించండి, స్పష్టంగా అర్థం కాలేదు. గోధుమ పిండి, పాలు, కందిపప్పు లేదా బియ్యం ధర అడగండి.',
+        msgUnclear: 'క్షమించండి, స్పష్టంగా అర్థం కాలేదు. గోధుమ పిండి, పాలు, కందిపప్పు లేదా బియ్యం చెప్పండి.',
         msgCartCleared: 'కార్ట్ ఖాళీ చేయబడింది. తర్వాత ఏమి తెప్పించాలో చెప్పండి.',
         msgEmptyCart: 'కార్ట్ ఖాళీగా ఉంది. ముందుగా ఒక వస్తువును చేర్చండి.',
-        msgApproved: 'కుటుంబ అనుమతి లభించింది. ఇప్పుడు మీరు ఆర్డర్ నిర్ధారించవచ్చు.'
+        msgApproved: 'కుటుంబ అనుమతి లభించింది. ఇప్పుడు మీరు ఆర్డర్ నిర్ధారించవచ్చు.',
+        msgItemNotInCart: 'ఆ వస్తువు కార్ట్‌లో లేదు.'
       },
       kn: {
         locale: 'kn-IN',
@@ -981,12 +1043,13 @@
         stateListening: '● ಕೇಳಿಸಿಕೊಳ್ಳುತ್ತಿದ್ದೇನೆ...',
         stateComparing: '● 5 ವೇದಿಕೆಗಳ ಹೋಲಿಕೆ',
         stateAdded: '● ಕಾರ್ಟ್‌ಗೆ ಸೇರಿಸಲಾಗಿದೆ',
+        stateRemoved: '● ಕಾರ್ಟ್‌ನಿಂದ ತೆಗೆದುಹಾಕಲಾಗಿದೆ',
         stateApproval: '● ಕುಟುಂಬದ ಅನುಮತಿ ಅಗತ್ಯ',
         stateOpening: '● ಆ್ಯಪ್ ತೆರೆಯುತ್ತಿದೆ...',
         replayBtn: 'ಮತ್ತೆ ಕೇಳಿ',
         assistantHeader: 'ಸಹಾಯಕರ ಉತ್ತರ',
         speakingTag: '🔊 ಮಾತನಾಡುತ್ತಿದೆ...',
-        greeting: 'ನಮಸ್ಕಾರ! ನಾನು ನಿಮ್ಮ AI Family Shopping Assistant. ಯಾವ ವಸ್ತುವಿನ ಬೆಲೆ ನೋಡಬೇಕು ಅಥವಾ ಯಾವ ಆ್ಯಪ್ ತೆರೆಯಬೇಕು ಎಂದು ಹೇಳಿ.',
+        greeting: 'ನಮಸ್ಕಾರ! ನಾನು ನಿಮ್ಮ AI Family Shopping Assistant. ಯಾವ ವಸ್ತುವನ್ನು ಕಾರ್ಟ್‌ಗೆ ಸೇರಿಸಬೇಕು ಅಥವಾ ಬೆಲೆ ನೋಡಬೇಕು ಹೇಳಿ.',
         micPrompt: 'ಹೇಳಿ, ಏನು ಬೇಕು?',
         micListeningPrompt: 'ಕೇಳುತ್ತಿದ್ದೇನೆ... ನಿಲ್ಲಿಸಲು ಒತ್ತಿ',
         micSub: 'ಮೈಕ್ ಒತ್ತಿ ಅಥವಾ ಕೆಳಗಿನ ಸಲಹೆಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ',
@@ -998,11 +1061,12 @@
         quickChipsTitle: 'ತ್ವರಿತ ಆದೇಶ ಸಲಹೆಗಳು:',
         chips: [
           { label: 'ಗೋಧಿ ಹಿಟ್ಟು 5 ಕೆಜಿ ಬೆಲೆ ಎಷ್ಟು?', cmd: 'ಗೋಧಿ ಹಿಟ್ಟು 5 ಕೆಜಿ ಬೆಲೆ ಎಷ್ಟು?' },
-          { label: 'ಹಾಲು 1 ಲೀಟರ್ ಮತ್ತು ಬ್ರೆಡ್ ಸೇರಿಸಿ', cmd: 'ಹಾಲು 1 ಲೀಟರ್ ಮತ್ತು ಬ್ರೆಡ್ ಸೇರಿಸಿ' },
+          { label: 'ಹಾಲು ಕಾರ್ಟ್‌ಗೆ ಸೇರಿಸಿ', cmd: 'ಹಾಲು ಕಾರ್ಟ್‌ಗೆ ಸೇರಿಸಿ' },
+          { label: '2 ಗೋಧಿ ಹಿಟ್ಟು ಸೇರಿಸಿ', cmd: '2 ಗೋಧಿ ಹಿಟ್ಟು ಸೇರಿಸಿ' },
+          { label: 'ಹಾಲು ತೆಗೆದುಹಾಕಿ', cmd: 'ಹಾಲು ತೆಗೆದುಹಾಕಿ' },
           { label: 'Zepto ತೆರೆಯಿರಿ', cmd: 'Zepto ತೆರೆಯಿರಿ' },
-          { label: 'ಅತ್ಯಂತ ಕಡಿಮೆ ಬೆಲೆ ತೆರೆಯಿರಿ', cmd: 'ಅತ್ಯಂತ ಕಡಿಮೆ ಬೆಲೆ ತೆರೆಯಿರಿ' },
           { label: 'ಆರ್ಡರ್ ದೃಢೀಕರಿಸಿ', cmd: 'ಆರ್ಡರ್ ದೃಢೀಕರಿಸಿ' },
-          { label: 'ನಿಲ್ಲಿಸಿ / ರದ್ದುಮಾಡಿ', cmd: 'ನಿಲ್ಲಿಸಿ' }
+          { label: 'ನಿಲ್ಲಿಸಿ', cmd: 'ನಿಲ್ಲಿಸಿ' }
         ],
         compareKicker: '5 ವೇದಿಕೆಗಳ ನೇರ ಬೆಲೆ ಹೋಲಿಕೆ',
         bestRecLabel: 'ಉತ್ತಮ ಆಯ್ಕೆ',
@@ -1034,10 +1098,11 @@
         bannerOpenBtn: 'ವೇದಿಕೆ ತೆರೆಯಿರಿ →',
         bannerResetBtn: 'ಮುಚ್ಚಿ',
         msgStopped: 'ಸರಿ, ನಿಲ್ಲಿಸಿದ್ದೇನೆ. ಮುಂದೆ ಏನು ಮಾಡಬೇಕು ಹೇಳಿ.',
-        msgUnclear: 'ಕ್ಷಮಿಸಿ, ಸ್ಪಷ್ಟವಾಗಿ ಅರ್ಥವಾಗಲಿಲ್ಲ. ಗೋಧಿ ಹಿಟ್ಟು, ಹಾಲು, ತೊಗರಿ ಬೇಳೆ ಅಥವಾ ಅಕ್ಕಿಯ ಬೆಲೆ ಕೇಳಿ.',
+        msgUnclear: 'ಕ್ಷಮಿಸಿ, ಸ್ಪಷ್ಟವಾಗಿ ಅರ್ಥವಾಗಲಿಲ್ಲ. ಗೋಧಿ ಹಿಟ್ಟು, ಹಾಲು, ತೊಗರಿ ಬೇಳೆ ಅಥವಾ ಅಕ್ಕಿ ಹೇಳಿ.',
         msgCartCleared: 'ಕಾರ್ಟ್ ಖಾಲಿ ಮಾಡಲಾಗಿದೆ. ಮುಂದೆ ಏನು ತರಿಸಬೇಕು ಹೇಳಿ.',
         msgEmptyCart: 'ಕಾರ್ಟ್ ಖಾಲಿಯಾಗಿದೆ. ದಯವಿಟ್ಟು ಮೊದಲು ವಸ್ತುವನ್ನು ಸೇರಿಸಿ.',
-        msgApproved: 'ಕುಟುಂಬದ ಅನುಮತಿ ದೊರೆತಿದೆ. ಈಗ ನೀವು ಆರ್ಡರ್ ದೃಢೀಕರಿಸಬಹುದು.'
+        msgApproved: 'ಕುಟುಂಬದ ಅನುಮತಿ ದೊರೆತಿದೆ. ಈಗ ನೀವು ಆರ್ಡರ್ ದೃಢೀಕರಿಸಬಹುದು.',
+        msgItemNotInCart: 'ಆ ವಸ್ತು ಕಾರ್ಟ್‌ನಲ್ಲಿ ಕಂಡುಬಂದಿಲ್ಲ.'
       },
       ml: {
         locale: 'ml-IN',
@@ -1049,12 +1114,13 @@
         stateListening: '● കേൾക്കുന്നു...',
         stateComparing: '● 5 പ്ലാറ്റ്‌ഫോം താരതമ്യം',
         stateAdded: '● കാർട്ടിലേക്ക് ചേർത്തു',
+        stateRemoved: '● കാർട്ടിൽ നിന്ന് നീക്കം ചെയ്തു',
         stateApproval: '● കുടുംബ അനുമതി ആവശ്യമാണ്',
         stateOpening: '● ആപ്പ് തുറക്കുന്നു...',
         replayBtn: 'വീണ്ടും കേൾക്കുക',
         assistantHeader: 'സഹായിയുടെ മറുപടി',
         speakingTag: '🔊 സംസാരിക്കുന്നു...',
-        greeting: 'നമസ്കാരം! ഞാൻ നിങ്ങളുടെ AI Family Shopping Assistant ആണ്. ഏത് സാധനത്തിന്റെ വിലയാണ് നോക്കേണ്ടതെന്ന് പറയൂ.',
+        greeting: 'നമസ്കാരം! ഞാൻ നിങ്ങളുടെ AI Family Shopping Assistant ആണ്. ഏത് സാധനമാണ് കാർട്ടിൽ ചേർക്കേണ്ടതെന്ന് പറയൂ.',
         micPrompt: 'പറയൂ, എന്താണ് വേണ്ടത്?',
         micListeningPrompt: 'കേൾക്കുന്നു... നിർത്താൻ അമർത്തുക',
         micSub: 'മൈക്ക് അമർത്തുക അല്ലെങ്കിൽ താഴെയുള്ള നിർദ്ദേശങ്ങൾ തിരഞ്ഞെടുക്കുക',
@@ -1066,11 +1132,12 @@
         quickChipsTitle: 'വേഗത്തിലുള്ള നിർദ്ദേശങ്ങൾ:',
         chips: [
           { label: 'ഗോതമ്പ് പൊടി 5 കിലോ വില എത്രയാണ്?', cmd: 'ഗോതമ്പ് പൊടി 5 കിലോ വില എത്രയാണ്?' },
-          { label: 'പാൽ 1 ലിറ്ററും ബ്രെഡും കാർട്ടിൽ ചേർക്കുക', cmd: 'പാൽ 1 ലിറ്ററും ബ്രെഡും കാർട്ടിൽ ചേർക്കുക' },
+          { label: 'പാൽ കാർട്ടിൽ ചേർക്കുക', cmd: 'പാൽ കാർട്ടിൽ ചേർക്കുക' },
+          { label: '2 ഗോതമ്പ് പൊടി ചേർക്കുക', cmd: '2 ഗോതമ്പ് പൊടി ചേർക്കുക' },
+          { label: 'പാൽ നീക്കം ചെയ്യുക', cmd: 'പാൽ നീക്കം ചെയ്യുക' },
           { label: 'Zepto തുറക്കുക', cmd: 'Zepto തുറക്കുക' },
-          { label: 'ഏറ്റവും കുറഞ്ഞ വില തുറക്കുക', cmd: 'ഏറ്റവും കുറഞ്ഞ വില തുറക്കുക' },
           { label: 'ഓർഡർ സ്ഥിരീകരിക്കുക', cmd: 'ഓർഡർ സ്ഥിരീകരിക്കുക' },
-          { label: 'നിർത്തുക / റദ്ദാക്കുക', cmd: 'നിർത്തുക' }
+          { label: 'നിർത്തുക', cmd: 'നിർത്തുക' }
         ],
         compareKicker: '5 പ്ലാറ്റ്‌ഫോമുകളുടെ നേരിട്ടുള്ള വില താരതമ്യം',
         bestRecLabel: 'മികച്ച തിരഞ്ഞെടുപ്പ്',
@@ -1102,10 +1169,11 @@
         bannerOpenBtn: 'പ്ലാറ്റ്‌ഫോം തുറക്കുക →',
         bannerResetBtn: 'അടയ്ക്കുക',
         msgStopped: 'ശരി, നിർത്തിയിരിക്കുന്നു. അടുത്തതായി എന്താണ് ചെയ്യേണ്ടതെന്ന് പറയൂ.',
-        msgUnclear: 'ക്ഷമിക്കണം, വ്യക്തമായി മനസ്സിലായില്ല. ഗോതമ്പ് പൊടി, പാൽ, തുവരപ്പരിപ്പ് അല്ലെങ്കിൽ അരിയുടെ വില ചോദിക്കൂ.',
+        msgUnclear: 'ക്ഷമിക്കണം, വ്യക്തമായി മനസ്സിലായില്ല. ഗോതമ്പ് പൊടി, പാൽ, തുവരപ്പരിപ്പ് അല്ലെങ്കിൽ അരി പറയൂ.',
         msgCartCleared: 'കാർട്ട് ഒഴിവാക്കിയിരിക്കുന്നു. അടുത്തതായി എന്താണ് വേണ്ടതെന്ന് പറയൂ.',
         msgEmptyCart: 'കാർട്ട് ഒഴിഞ്ഞുകിടക്കുന്നു. ആദ്യം ഒരു സാധനം ചേർക്കുക.',
-        msgApproved: 'കുടുംബ അനുമതി ലഭിച്ചു. ഇപ്പോൾ നിങ്ങൾക്ക് ഓർഡർ സ്ഥിരീകരിക്കാം.'
+        msgApproved: 'കുടുംബ അനുമതി ലഭിച്ചു. ഇപ്പോൾ നിങ്ങൾക്ക് ഓർഡർ സ്ഥിരീകരിക്കാം.',
+        msgItemNotInCart: 'ആ സാധനം കാർട്ടിൽ കണ്ടെത്താനായില്ല.'
       },
       pa: {
         locale: 'pa-IN',
@@ -1117,12 +1185,13 @@
         stateListening: '● ਸੁਣ ਰਿਹਾ ਹਾਂ...',
         stateComparing: '● 5 ਪਲੇਟਫਾਰਮ ਤੁਲਨਾ',
         stateAdded: '● ਕਾਰਟ ਵਿੱਚ ਜੋੜਿਆ ਗਿਆ',
+        stateRemoved: '● ਕਾਰਟ ਵਿੱਚੋਂ ਹਟਾਇਆ ਗਿਆ',
         stateApproval: '● ਪਰਿਵਾਰ ਦੀ ਮਨਜ਼ੂਰੀ ਲੋੜੀਂਦੀ ਹੈ',
         stateOpening: '● ਐਪ ਖੁੱਲ੍ਹ ਰਿਹਾ ਹੈ...',
         replayBtn: 'ਦੁਬਾਰਾ ਸੁਣੋ',
         assistantHeader: 'ਸਹਾਇਕ ਦਾ ਜਵਾਬ',
         speakingTag: '🔊 ਬੋਲ ਰਿਹਾ ਹੈ...',
-        greeting: 'ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਮੈਂ ਤੁਹਾਡਾ AI Family Shopping Assistant ਹਾਂ। ਦੱਸੋ ਕਿਸ ਸਾਮਾਨ ਦੀ ਕੀਮਤ ਦੇਖਣੀ ਹੈ ਜਾਂ ਕਿਹੜਾ ਐਪ ਖੋਲ੍ਹਣਾ ਹੈ?',
+        greeting: 'ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਮੈਂ ਤੁਹਾਡਾ AI Family Shopping Assistant ਹਾਂ। ਦੱਸੋ ਕਿਹੜਾ ਸਾਮਾਨ ਕਾਰਟ ਵਿੱਚ ਜੋੜਨਾ ਹੈ ਜਾਂ ਕੀਮਤ ਦੇਖਣੀ ਹੈ?',
         micPrompt: 'ਬੋਲੋ, ਕੀ ਚਾਹੀਦਾ ਹੈ?',
         micListeningPrompt: 'ਸੁਣ ਰਿਹਾ ਹਾਂ... ਰੋਕਣ ਲਈ ਦਬਾਓ',
         micSub: 'ਮਾਈਕ ਦਬਾਓ ਜਾਂ ਹੇਠਾਂ ਦਿੱਤੇ ਸੁਝਾਅ ਚੁਣੋ',
@@ -1134,11 +1203,12 @@
         quickChipsTitle: 'ਤੁਰੰਤ ਹੁਕਮ ਸੁਝਾਅ:',
         chips: [
           { label: 'ਕਣਕ ਦਾ ਆਟਾ 5 ਕਿਲੋ ਦੀ ਕੀਮਤ ਕੀ ਹੈ?', cmd: 'ਕਣਕ ਦਾ ਆਟਾ 5 ਕਿਲੋ ਦੀ ਕੀਮਤ ਕੀ ਹੈ?' },
-          { label: 'ਦੁੱਧ 1 ਲੀਟਰ ਅਤੇ ਬ੍ਰੈੱਡ ਕਾਰਟ ਵਿੱਚ ਜੋੜੋ', cmd: 'ਦੁੱਧ 1 ਲੀਟਰ ਅਤੇ ਬ੍ਰੈੱਡ ਕਾਰਟ ਵਿੱਚ ਜੋੜੋ' },
+          { label: 'ਦੁੱਧ ਕਾਰਟ ਵਿੱਚ ਜੋੜੋ', cmd: 'ਦੁੱਧ ਕਾਰਟ ਵਿੱਚ ਜੋੜੋ' },
+          { label: '2 ਕਣਕ ਦਾ ਆਟਾ ਜੋੜੋ', cmd: '2 ਕਣਕ ਦਾ ਆਟਾ ਜੋੜੋ' },
+          { label: 'ਦੁੱਧ ਹਟਾਓ', cmd: 'ਦੁੱਧ ਹਟਾਓ' },
           { label: 'Zepto ਖੋਲ੍ਹੋ', cmd: 'Zepto ਖੋਲ੍ਹੋ' },
-          { label: 'ਸਭ ਤੋਂ ਸਸਤਾ ਖੋਲ੍ਹੋ', cmd: 'ਸਭ ਤੋਂ ਸਸਤਾ ਖੋਲ੍ਹੋ' },
           { label: 'ਆਰਡਰ ਪੱਕਾ ਕਰੋ', cmd: 'ਆਰਡਰ ਪੱਕਾ ਕਰੋ' },
-          { label: 'ਰੁਕੋ / ਰੱਦ ਕਰੋ', cmd: 'ਰੁਕੋ' }
+          { label: 'ਰੁਕੋ', cmd: 'ਰੁਕੋ' }
         ],
         compareKicker: '5 ਪਲੇਟਫਾਰਮਾਂ ਦੀ ਸਿੱਧੀ ਕੀਮਤ ਤੁਲਨਾ',
         bestRecLabel: 'ਸਭ ਤੋਂ ਵਧੀਆ ਵਿਕਲਪ',
@@ -1170,14 +1240,15 @@
         bannerOpenBtn: 'ਪਲੇਟਫਾਰਮ ਖੋਲ੍ਹੋ →',
         bannerResetBtn: 'ਬੰਦ ਕਰੋ',
         msgStopped: 'ਠੀਕ ਹੈ, ਮੈਂ ਰੁਕ ਗਿਆ ਹਾਂ। ਦੱਸੋ ਹੁਣ ਕੀ ਕਰਨਾ ਹੈ?',
-        msgUnclear: 'ਮਾਫ਼ ਕਰਨਾ, ਸਾਫ਼ ਸਮਝ ਨਹੀਂ ਆਇਆ। ਕਿਰਪਾ ਕਰਕੇ ਕਣਕ ਦਾ ਆਟਾ, ਦੁੱਧ, ਅਰਹਰ ਦਾਲ ਜਾਂ ਚੌਲਾਂ ਦੀ ਕੀਮਤ ਪੁੱਛੋ।',
+        msgUnclear: 'ਮਾਫ਼ ਕਰਨਾ, ਸਾਫ਼ ਸਮਝ ਨਹੀਂ ਆਇਆ। ਕਿਰਪਾ ਕਰਕੇ ਕਣਕ ਦਾ ਆਟਾ, ਦੁੱਧ, ਅਰਹਰ ਦਾਲ ਜਾਂ ਚੌਲ ਬੋਲੋ।',
         msgCartCleared: 'ਕਾਰਟ ਖਾਲੀ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਦੱਸੋ ਹੁਣ ਕੀ ਮੰਗਵਾਉਣਾ ਹੈ?',
         msgEmptyCart: 'ਕਾਰਟ ਖਾਲੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਪਹਿਲਾਂ ਕੋਈ ਸਾਮਾਨ ਜੋੜੋ।',
-        msgApproved: 'ਪਰਿਵਾਰ ਦੀ ਮਨਜ਼ੂਰੀ ਮਿਲ ਗਈ ਹੈ। ਹੁਣ ਤੁਸੀਂ ਆਰਡਰ ਪੱਕਾ ਕਰ ਸਕਦੇ ਹੋ।'
+        msgApproved: 'ਪਰਿਵਾਰ ਦੀ ਮਨਜ਼ੂਰੀ ਮਿਲ ਗਈ ਹੈ। ਹੁਣ ਤੁਸੀਂ ਆਰਡਰ ਪੱਕਾ ਕਰ ਸਕਦੇ ਹੋ।',
+        msgItemNotInCart: 'ਇਹ ਸਾਮਾਨ ਕਾਰਟ ਵਿੱਚ ਨਹੀਂ ਮਿਲਿਆ।'
       }
     };
 
-    // 2. SIMPLE, EVERYDAY NON-BRANDED PRODUCT CATALOG (ALL 10 INDIAN LANGUAGES)
+    // 2. EVERYDAY NON-BRANDED HOUSEHOLD & MEDICINE CATALOG (ALL 10 LANGUAGES)
     const CATALOG = [
       {
         id: 'wheat-flour-5kg',
@@ -1196,16 +1267,24 @@
           pa: 'ਕਣਕ ਦਾ ਆਟਾ (5 ਕਿਲੋ)'
         },
         units: {
-          hi: '5 किलो पैक', en: '5 kg pack', mr: '5 किलो पॅक', gu: '5 કિલો પેક', bn: '৫ কেজি প্যাক',
-          ta: '5 கிலோ பேக்', te: '5 కిలోల ప్యాక్', kn: '5 ಕೆಜಿ ಪ್ಯಾಕ್', ml: '5 കിലോ പാക്ക്', pa: '5 ਕਿਲੋ ਪੈਕ'
+          hi: '5 किलो पैक',
+          en: '5 kg pack',
+          mr: '5 किलो पॅक',
+          gu: '5 કિલો પેક',
+          bn: '৫ কেজি প্যাক',
+          ta: '5 கிலோ பேக்',
+          te: '5 కిలోల ప్యాక్',
+          kn: '5 ಕೆಜಿ ಪ್ಯಾಕ್',
+          ml: '5 കിലോ പാക്ക്',
+          pa: '5 ਕਿਲੋ ਪੈਕ'
         },
         keywords: ['आटा', 'गेहूं', 'wheat', 'flour', 'atta', 'पीठ', 'લોટ', 'আটা', 'கோதுமை', 'గోధుమ', 'ಗೋಧಿ', 'ഗോതമ്പ്', 'ਆਟਾ'],
         offers: {
-          zepto:     { price: 238, mins: 9,  rating: 4.8, inStock: true },
-          blinkit:   { price: 245, mins: 11, rating: 4.8, inStock: true },
-          amazon:    { price: 229, mins: 45, rating: 4.6, inStock: true },
+          zepto: { price: 238, mins: 9, rating: 4.8, inStock: true },
+          blinkit: { price: 245, mins: 11, rating: 4.8, inStock: true },
+          amazon: { price: 229, mins: 45, rating: 4.6, inStock: true },
           instamart: { price: 242, mins: 12, rating: 4.7, inStock: true },
-          flipkart:  { price: 234, mins: 35, rating: 4.6, inStock: true }
+          flipkart: { price: 234, mins: 35, rating: 4.6, inStock: true }
         }
       },
       {
@@ -1225,16 +1304,24 @@
           pa: 'ਦੁੱਧ (1 ਲੀਟਰ)'
         },
         units: {
-          hi: '1 लीटर पैक', en: '1 L pack', mr: '1 लिटर पॅक', gu: '1 લિટર પેક', bn: '১ লিটার প্যাক',
-          ta: '1 லிட்டர் பேக்', te: '1 లీటరు ప్యాక్', kn: '1 ಲೀಟರ್ ಪ್ಯಾಕ್', ml: '1 ലിറ്റർ പാക്ക്', pa: '1 ਲੀਟਰ ਪੈਕ'
+          hi: '1 लीटर पैक',
+          en: '1 L pack',
+          mr: '1 लिटर पॅक',
+          gu: '1 લિટર પેક',
+          bn: '১ লিটার প্যাক',
+          ta: '1 லிட்டர் பேக்',
+          te: '1 లీటరు పౌచ్',
+          kn: '1 ಲೀಟರ್ ಪ್ಯಾಕ್',
+          ml: '1 ലിറ്റർ പാക്ക്',
+          pa: '1 ਲੀਟਰ ਪੈਕ'
         },
         keywords: ['दूध', 'milk', 'दudh', 'દૂધ', 'দুধ', 'பால்', 'పాలు', 'ಹಾಲು', 'പാൽ', 'ਦੁੱਧ'],
         offers: {
-          zepto:     { price: 54, mins: 10, rating: 4.8, inStock: true },
-          blinkit:   { price: 54, mins: 8,  rating: 4.9, inStock: true },
-          amazon:    { price: 56, mins: 40, rating: 4.5, inStock: true },
+          zepto: { price: 54, mins: 10, rating: 4.8, inStock: true },
+          blinkit: { price: 54, mins: 8, rating: 4.9, inStock: true },
+          amazon: { price: 56, mins: 40, rating: 4.5, inStock: true },
           instamart: { price: 55, mins: 11, rating: 4.7, inStock: true },
-          flipkart:  { price: 55, mins: 35, rating: 4.5, inStock: true }
+          flipkart: { price: 55, mins: 35, rating: 4.5, inStock: true }
         }
       },
       {
@@ -1254,16 +1341,24 @@
           pa: 'ਅਰਹਰ ਦਾਲ (1 ਕਿਲੋ)'
         },
         units: {
-          hi: '1 किलो पैक', en: '1 kg pack', mr: '1 किलो पॅक', gu: '1 કિલો પેક', bn: '১ কেজি প্যাক',
-          ta: '1 கிலோ பேக்', te: '1 కిలో ప్యాక్', kn: '1 ಕೆಜಿ ಪ್ಯಾಕ್', ml: '1 കിലോ പാക്ക്', pa: '1 ਕਿਲੋ ਪੈਕ'
+          hi: '1 किलो पैक',
+          en: '1 kg pack',
+          mr: '1 किलो पॅक',
+          gu: '1 કિલો પેક',
+          bn: '১ কেজি প্যাক',
+          ta: '1 கிலோ பேக்',
+          te: '1 కిలో ప్యాక్',
+          kn: '1 ಕೆಜಿ ಪ್ಯಾಕ್',
+          ml: '1 കിലോ പാക്ക്',
+          pa: '1 ਕਿਲੋ ਪੈਕ'
         },
         keywords: ['दाल', 'तूर', 'toor', 'dal', 'डाळ', 'દાળ', 'ডাল', 'பருப்பு', 'పప్పు', 'ಬೇಳೆ', 'പരിപ്പ്', 'ਦਾਲ'],
         offers: {
-          zepto:     { price: 168, mins: 10, rating: 4.8, inStock: true },
-          blinkit:   { price: 174, mins: 11, rating: 4.7, inStock: true },
-          amazon:    { price: 162, mins: 45, rating: 4.6, inStock: true },
+          zepto: { price: 168, mins: 10, rating: 4.8, inStock: true },
+          blinkit: { price: 174, mins: 11, rating: 4.7, inStock: true },
+          amazon: { price: 162, mins: 45, rating: 4.6, inStock: true },
           instamart: { price: 170, mins: 12, rating: 4.7, inStock: true },
-          flipkart:  { price: 165, mins: 35, rating: 4.6, inStock: true }
+          flipkart: { price: 165, mins: 35, rating: 4.6, inStock: true }
         }
       },
       {
@@ -1283,16 +1378,24 @@
           pa: 'ਚੌਲ (5 ਕਿਲੋ)'
         },
         units: {
-          hi: '5 किलो बैग', en: '5 kg bag', mr: '5 किलो पिशवी', gu: '5 કિલો બેગ', bn: '৫ কেজি ব্যাগ',
-          ta: '5 கிலோ பை', te: '5 కిలోల బ్యాగ్', kn: '5 ಕೆಜಿ ಚೀಲ', ml: '5 കിലോ ബാഗ്', pa: '5 ਕਿਲੋ ਬੈਗ'
+          hi: '5 किलो बैग',
+          en: '5 kg bag',
+          mr: '5 किलो पिशवी',
+          gu: '5 કિલો બેગ',
+          bn: '৫ কেজি ব্যাগ',
+          ta: '5 கிலோ பை',
+          te: '5 కిలోల బ్యాగ్',
+          kn: '5 ಕೆಜಿ ಚೀಲ',
+          ml: '5 കിലോ ബാഗ്',
+          pa: '5 ਕਿਲੋ ਬੈਗ'
         },
         keywords: ['चावल', 'rice', 'तांदूळ', 'ચોખા', 'চাল', 'அரிசி', 'బియ్యం', 'ಅಕ್ಕಿ', 'അരി', 'ਚੌਲ'],
         offers: {
-          zepto:     { price: 385, mins: 10, rating: 4.8, inStock: true },
-          blinkit:   { price: 395, mins: 12, rating: 4.7, inStock: true },
-          amazon:    { price: 369, mins: 50, rating: 4.7, inStock: true },
+          zepto: { price: 385, mins: 10, rating: 4.8, inStock: true },
+          blinkit: { price: 395, mins: 12, rating: 4.7, inStock: true },
+          amazon: { price: 369, mins: 50, rating: 4.7, inStock: true },
           instamart: { price: 389, mins: 13, rating: 4.6, inStock: true },
-          flipkart:  { price: 375, mins: 40, rating: 4.6, inStock: true }
+          flipkart: { price: 375, mins: 40, rating: 4.6, inStock: true }
         }
       },
       {
@@ -1312,16 +1415,24 @@
           pa: 'ਖਾਣਾ ਪਕਾਉਣ ਵਾਲਾ ਤੇਲ (1 ਲੀਟਰ)'
         },
         units: {
-          hi: '1 लीटर पाउच', en: '1 L pouch', mr: '1 लिटर पाऊच', gu: '1 લિટર પાઉચ', bn: '১ লিটার পাউচ',
-          ta: '1 லிட்டர் பை', te: '1 లీటరు పౌచ్', kn: '1 ಲೀಟರ್ ಪೌಚ್', ml: '1 ലിറ്റർ പൗച്ച്', pa: '1 ਲੀਟਰ ਪਾਊਚ'
+          hi: '1 लीटर पाउच',
+          en: '1 L pouch',
+          mr: '1 लिटर पाऊच',
+          gu: '1 લિટર પાઉચ',
+          bn: '১ লিটার পাউচ',
+          ta: '1 லிட்டர் பை',
+          te: '1 లీటరు పౌచ్',
+          kn: '1 ಲೀಟರ್ ಪೌಚ್',
+          ml: '1 ലിറ്റർ പൗച്ച്',
+          pa: '1 ਲੀਟਰ ਪਾਊਚ'
         },
         keywords: ['तेल', 'oil', 'તેલ', 'তেল', 'எண்ணெய்', 'నూనె', 'ಎಣ್ಣೆ', 'എണ്ണ', 'ਤੇਲ'],
         offers: {
-          zepto:     { price: 132, mins: 9,  rating: 4.7, inStock: true },
-          blinkit:   { price: 138, mins: 10, rating: 4.8, inStock: true },
-          amazon:    { price: 128, mins: 45, rating: 4.6, inStock: true },
+          zepto: { price: 132, mins: 9, rating: 4.7, inStock: true },
+          blinkit: { price: 138, mins: 10, rating: 4.8, inStock: true },
+          amazon: { price: 128, mins: 45, rating: 4.6, inStock: true },
           instamart: { price: 135, mins: 12, rating: 4.7, inStock: true },
-          flipkart:  { price: 130, mins: 35, rating: 4.6, inStock: true }
+          flipkart: { price: 130, mins: 35, rating: 4.6, inStock: true }
         }
       },
       {
@@ -1341,16 +1452,24 @@
           pa: 'ਬ੍ਰੈੱਡ (400 ਗ੍ਰਾਮ)'
         },
         units: {
-          hi: '400 ग्राम पैक', en: '400 g pack', mr: '400 ग्रॅम पॅक', gu: '400 ગ્રામ પેક', bn: '৪০০ গ্রাম প্যাক',
-          ta: '400 கிராம் பேக்', te: '400 గ్రాముల ప్యాక్', kn: '400 ಗ್ರಾಂ ಪ್ಯಾಕ್', ml: '400 ഗ്രാം പാക്ക്', pa: '400 ਗ੍ਰਾਮ ਪੈਕ'
+          hi: '400 ग्राम पैक',
+          en: '400 g pack',
+          mr: '400 ग्रॅम पॅक',
+          gu: '400 ગ્રામ પેક',
+          bn: '৪০০ গ্রাম প্যাক',
+          ta: '400 கிராம் பேக்',
+          te: '400 గ్రాముల ప్యాక్',
+          kn: '400 ಗ್ರಾಂ ಪ್ಯಾಕ್',
+          ml: '400 ഗ്രാം പാക്ക്',
+          pa: '400 ਗ੍ਰਾਮ ਪੈਕ'
         },
         keywords: ['ब्रेड', 'bread', 'બ્રેડ', 'পাউরুটি', 'ரொட்டி', 'బ్రెడ్', 'ಬ್ರೆಡ್', 'ബ്രെഡ്', 'ਬ੍ਰੈੱਡ'],
         offers: {
-          zepto:     { price: 45, mins: 9,  rating: 4.8, inStock: true },
-          blinkit:   { price: 42, mins: 8,  rating: 4.8, inStock: true },
-          amazon:    { price: 46, mins: 45, rating: 4.5, inStock: true },
+          zepto: { price: 45, mins: 9, rating: 4.8, inStock: true },
+          blinkit: { price: 42, mins: 8, rating: 4.8, inStock: true },
+          amazon: { price: 46, mins: 45, rating: 4.5, inStock: true },
           instamart: { price: 44, mins: 10, rating: 4.7, inStock: true },
-          flipkart:  { price: 44, mins: 35, rating: 4.5, inStock: true }
+          flipkart: { price: 44, mins: 35, rating: 4.5, inStock: true }
         }
       },
       {
@@ -1370,16 +1489,24 @@
           pa: 'ਖੰਡ (1 ਕਿਲੋ)'
         },
         units: {
-          hi: '1 किलो पैक', en: '1 kg pack', mr: '1 किलो पॅक', gu: '1 કિલો પેક', bn: '১ কেজি প্যাক',
-          ta: '1 கிலோ பேக்', te: '1 కిలో ప్యాక్', kn: '1 ಕೆಜಿ ಪ್ಯಾಕ್', ml: '1 കിലോ പാക്ക്', pa: '1 ਕਿਲੋ ਪੈਕ'
+          hi: '1 किलो पैक',
+          en: '1 kg pack',
+          mr: '1 किलो पॅक',
+          gu: '1 કિલો પેક',
+          bn: '১ কেজি প্যাক',
+          ta: '1 கிலோ பேக்',
+          te: '1 కిలో ప్యాక్',
+          kn: '1 ಕೆಜಿ ಪ್ಯಾಕ್',
+          ml: '1 കിലോ പാക്ക്',
+          pa: '1 ਕਿਲੋ ਪੈਕ'
         },
         keywords: ['चीनी', 'sugar', 'साखर', 'ખાંડ', 'চিনি', 'சர்க்கரை', 'చక్కెర', 'ಸಕ್ಕರೆ', 'പഞ്ചസാര', 'ਖੰਡ'],
         offers: {
-          zepto:     { price: 48, mins: 9,  rating: 4.8, inStock: true },
-          blinkit:   { price: 50, mins: 10, rating: 4.8, inStock: true },
-          amazon:    { price: 46, mins: 45, rating: 4.7, inStock: true },
+          zepto: { price: 48, mins: 9, rating: 4.8, inStock: true },
+          blinkit: { price: 50, mins: 10, rating: 4.8, inStock: true },
+          amazon: { price: 46, mins: 45, rating: 4.7, inStock: true },
           instamart: { price: 49, mins: 11, rating: 4.7, inStock: true },
-          flipkart:  { price: 47, mins: 35, rating: 4.7, inStock: true }
+          flipkart: { price: 47, mins: 35, rating: 4.7, inStock: true }
         }
       },
       {
@@ -1399,16 +1526,24 @@
           pa: 'ਚਾਹ ਪੱਤੀ (250 ਗ੍ਰਾਮ)'
         },
         units: {
-          hi: '250 ग्राम पैक', en: '250 g pack', mr: '250 ग्रॅम पॅक', gu: '250 ગ્રામ પેક', bn: '২৫০ গ্রাম প্যাক',
-          ta: '250 கிராம் பேக்', te: '250 గ్రాముల ప్యాక్', kn: '250 ಗ್ರಾಂ ಪ್ಯಾಕ್', ml: '250 ഗ്രാം പാക്ക്', pa: '250 ਗ੍ਰਾਮ ਪੈਕ'
+          hi: '250 ग्राम पैक',
+          en: '250 g pack',
+          mr: '250 ग्रॅम पॅक',
+          gu: '250 ગ્રામ પેક',
+          bn: '২৫০ গ্রাম প্যাক',
+          ta: '250 கிராம் பேக்',
+          te: '250 గ్రాముల ప్యాక్',
+          kn: '250 ಗ್ರಾಂ ಪ್ಯಾಕ್',
+          ml: '250 ഗ്രാം പാക്ക്',
+          pa: '250 ਗ੍ਰਾਮ ਪੈਕ'
         },
         keywords: ['चाय', 'tea', 'चहा', 'ચા', 'চা', 'தேயிலை', 'తేయాకు', 'ಚಹಾ', 'ചായ', 'ਚਾਹ'],
         offers: {
-          zepto:     { price: 118, mins: 9,  rating: 4.8, inStock: true },
-          blinkit:   { price: 122, mins: 10, rating: 4.8, inStock: true },
-          amazon:    { price: 114, mins: 45, rating: 4.7, inStock: true },
+          zepto: { price: 118, mins: 9, rating: 4.8, inStock: true },
+          blinkit: { price: 122, mins: 10, rating: 4.8, inStock: true },
+          amazon: { price: 114, mins: 45, rating: 4.7, inStock: true },
           instamart: { price: 120, mins: 11, rating: 4.7, inStock: true },
-          flipkart:  { price: 116, mins: 35, rating: 4.6, inStock: true }
+          flipkart: { price: 116, mins: 35, rating: 4.6, inStock: true }
         }
       },
       {
@@ -1428,16 +1563,24 @@
           pa: 'ਆਲੂ (2 ਕਿਲੋ)'
         },
         units: {
-          hi: '2 किलो ताज़ा', en: '2 kg fresh', mr: '2 किलो ताजे', gu: '2 કિલો તાજા', bn: '২ কেজি তাজা',
-          ta: '2 கிலோ புதியது', te: '2 కిలోల తాజావి', kn: '2 ಕೆಜಿ ತಾಜಾ', ml: '2 കിലോ ഫ്രഷ്', pa: '2 ਕਿਲੋ ਤਾਜ਼ਾ'
+          hi: '2 किलो ताज़ा',
+          en: '2 kg fresh',
+          mr: '2 किलो ताजे',
+          gu: '2 કિલો તાજા',
+          bn: '২ কেজি তাজা',
+          ta: '2 கிலோ புதியது',
+          te: '2 కిలోల తాజావి',
+          kn: '2 ಕೆಜಿ ತಾಜಾ',
+          ml: '2 കിലോ ഫ്രഷ്',
+          pa: '2 ਕਿਲੋ ਤਾਜ਼ਾ'
         },
         keywords: ['आलू', 'potato', 'बटाटे', 'બટાકા', 'আলু', 'உருளை', 'బంగాళదుంప', 'ಆಲೂಗಡ್ಡೆ', 'ഉരുളക്കിഴങ്ങ്', 'ਆਲੂ'],
         offers: {
-          zepto:     { price: 62, mins: 9,  rating: 4.7, inStock: true },
-          blinkit:   { price: 60, mins: 8,  rating: 4.8, inStock: true },
-          amazon:    { price: 64, mins: 45, rating: 4.5, inStock: true },
+          zepto: { price: 62, mins: 9, rating: 4.7, inStock: true },
+          blinkit: { price: 60, mins: 8, rating: 4.8, inStock: true },
+          amazon: { price: 64, mins: 45, rating: 4.5, inStock: true },
           instamart: { price: 61, mins: 10, rating: 4.7, inStock: true },
-          flipkart:  { price: 63, mins: 35, rating: 4.5, inStock: true }
+          flipkart: { price: 63, mins: 35, rating: 4.5, inStock: true }
         }
       },
       {
@@ -1457,16 +1600,24 @@
           pa: 'ਟਮਾਟਰ (1 ਕਿਲੋ)'
         },
         units: {
-          hi: '1 किलो ताज़ा', en: '1 kg fresh', mr: '1 किलो ताजे', gu: '1 કિલો તાજા', bn: '১ কেজি তাজা',
-          ta: '1 கிலோ புதியது', te: '1 కిలో తాజావి', kn: '1 ಕೆಜಿ ತಾಜಾ', ml: '1 കിലോ ഫ്രഷ്', pa: '1 ਕਿਲੋ ਤਾਜ਼ਾ'
+          hi: '1 किलो ताज़ा',
+          en: '1 kg fresh',
+          mr: '1 किलो ताजे',
+          gu: '1 કિલો તાજા',
+          bn: '১ কেজি তাজা',
+          ta: '1 கிலோ புதியது',
+          te: '1 కిలో తాజావి',
+          kn: '1 ಕೆಜಿ ತಾಜಾ',
+          ml: '1 കിലോ ഫ്രഷ്',
+          pa: '1 ਕਿਲੋ ਤਾਜ਼ਾ'
         },
         keywords: ['टमाटर', 'tomato', 'टोमॅटो', 'ટામેટાં', 'টমেটো', 'தக்காளி', 'టమాటా', 'ಟೊಮ್ಯಾಟೊ', 'തക്കാളി', 'ਟਮਾਟਰ'],
         offers: {
-          zepto:     { price: 38, mins: 9,  rating: 4.7, inStock: true },
-          blinkit:   { price: 36, mins: 8,  rating: 4.8, inStock: true },
-          amazon:    { price: 40, mins: 45, rating: 4.5, inStock: true },
+          zepto: { price: 38, mins: 9, rating: 4.7, inStock: true },
+          blinkit: { price: 36, mins: 8, rating: 4.8, inStock: true },
+          amazon: { price: 40, mins: 45, rating: 4.5, inStock: true },
           instamart: { price: 37, mins: 10, rating: 4.7, inStock: true },
-          flipkart:  { price: 39, mins: 35, rating: 4.5, inStock: true }
+          flipkart: { price: 39, mins: 35, rating: 4.5, inStock: true }
         }
       },
       {
@@ -1486,21 +1637,29 @@
           pa: 'ਬੁਖਾਰ ਦੀ ਦਵਾਈ (500 mg)'
         },
         units: {
-          hi: '15 गोलियाँ', en: '15 tablets', mr: '15 गोळ्या', gu: '15 ગોળીઓ', bn: '১৫টি ট্যাবলেট',
-          ta: '15 மாத்திரைகள்', te: '15 మాత్రలు', kn: '15 ಮಾತ್ರೆಗಳು', ml: '15 ഗുളികകൾ', pa: '15 ਗੋਲੀਆਂ'
+          hi: '15 गोलियाँ',
+          en: '15 tablets',
+          mr: '15 गोळ्या',
+          gu: '15 ગોળીઓ',
+          bn: '১৫টি ট্যাবলেট',
+          ta: '15 மாத்திரைகள்',
+          te: '15 మాత్రలు',
+          kn: '15 ಮಾತ್ರೆಗಳು',
+          ml: '15 ഗുളികകൾ',
+          pa: '15 ਗੋਲੀਆਂ'
         },
         keywords: ['दवा', 'बुखार', 'medicine', 'fever', 'paracetamol', 'औषध', 'દવા', 'ওষুধ', 'மருந்து', 'మందు', 'ಔಷಧಿ', 'മരുന്ന്', 'ਦਵਾਈ'],
         offers: {
-          zepto:     { price: 32, mins: 10, rating: 4.8, inStock: true },
-          blinkit:   { price: 30, mins: 9,  rating: 4.9, inStock: true },
-          amazon:    { price: 34, mins: 45, rating: 4.6, inStock: true },
+          zepto: { price: 32, mins: 10, rating: 4.8, inStock: true },
+          blinkit: { price: 30, mins: 9, rating: 4.9, inStock: true },
+          amazon: { price: 34, mins: 45, rating: 4.6, inStock: true },
           instamart: { price: 31, mins: 11, rating: 4.7, inStock: true },
-          flipkart:  { price: 32, mins: 35, rating: 4.6, inStock: true }
+          flipkart: { price: 32, mins: 35, rating: 4.6, inStock: true }
         }
       }
     ];
 
-    // 3. 5 PLATFORMS WITH REAL MOBILE DEEP LINKS & WEB SEARCH URLS
+    // 3. 5 PLATFORMS WITH MOBILE DEEP LINKS & WEB SEARCH FALLBACKS
     const PLATFORMS = {
       zepto: {
         id: 'zepto',
@@ -1539,7 +1698,7 @@
       }
     };
 
-    // 4. APPLICATION STATE
+    // 4. APPLICATION STATE + LOCALSTORAGE PERSISTENCE
     let currentLang = 'hi';
     let isMuted = false;
     let isListening = false;
@@ -1558,6 +1717,55 @@
         isMedicine: false
       }
     ];
+
+    function persistState() {
+      try {
+        localStorage.setItem(
+          STORAGE_KEY,
+          JSON.stringify({
+            currentLang,
+            isMuted,
+            activeProductId: activeProduct.id,
+            adminApproved,
+            cart
+          })
+        );
+      } catch (e) {
+        // Ignore storage quota or private mode errors
+      }
+    }
+
+    function restoreState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const saved = JSON.parse(raw);
+        if (saved.currentLang && I18N[saved.currentLang]) {
+          currentLang = saved.currentLang;
+        }
+        if (typeof saved.isMuted === 'boolean') {
+          isMuted = saved.isMuted;
+        }
+        if (saved.activeProductId) {
+          const found = CATALOG.find((c) => c.id === saved.activeProductId);
+          if (found) activeProduct = found;
+        }
+        if (typeof saved.adminApproved === 'boolean') {
+          adminApproved = saved.adminApproved;
+        }
+        if (Array.isArray(saved.cart)) {
+          cart = saved.cart.filter(
+            (item) =>
+              item &&
+              CATALOG.some((p) => p.id === item.productId) &&
+              PLATFORMS[item.platformId] &&
+              Number(item.qty) > 0
+          );
+        }
+      } catch (e) {
+        // Ignore malformed localStorage payload
+      }
+    }
 
     function t() {
       return I18N[currentLang] || I18N.hi;
@@ -1655,8 +1863,7 @@
       speak(lastSpokenText);
     }
 
-    function toggleMute() {
-      isMuted = !isMuted;
+    function applyMuteButtonVisuals() {
       const btn = document.getElementById('muteToggleBtn');
       const label = document.getElementById('uiMuteLabel');
       const icon = document.getElementById('muteIcon');
@@ -1664,27 +1871,36 @@
       if (isMuted) {
         if ('speechSynthesis' in window) window.speechSynthesis.cancel();
         document.getElementById('speakingPulseTag').classList.add('hidden');
-        btn.className = 'px-4 py-2 rounded-full font-bold text-sm flex items-center gap-2 border-2 transition cursor-pointer bg-rose-50 border-rose-500 text-rose-950 hover:bg-rose-100';
+        btn.className =
+          'px-4 py-2 rounded-full font-bold text-sm flex items-center gap-2 border-2 transition cursor-pointer bg-rose-50 border-rose-500 text-rose-950 hover:bg-rose-100';
         label.textContent = t().speakerMuted;
-        icon.innerHTML = `<svg class="w-5 h-5 text-rose-700" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75L19.5 12m0 0l2.25 2.25M19.5 12l2.25-2.25M19.5 12l-2.25 2.25m-10.5-6l4.72-4.72a.75.75 0 011.28.531V19.94a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.506-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.395C2.806 8.757 3.63 8.25 4.51 8.25H6.75z" /></svg>`;
-        showToast(t().speakerMuted);
+        icon.innerHTML = `<svg class="w-5 h-5 text-rose-700" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75L19.5 12m0 0l2.25 2.25M19.5 12l2.25 2.25M19.5 12l-2.25 2.25m-10.5-6l4.72-4.72a.75.75 0 011.28.531V19.94a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.506-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.395C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" /></svg>`;
       } else {
-        btn.className = 'px-4 py-2 rounded-full font-bold text-sm flex items-center gap-2 border-2 transition cursor-pointer bg-green-50 border-green-500 text-green-950 hover:bg-green-100';
+        btn.className =
+          'px-4 py-2 rounded-full font-bold text-sm flex items-center gap-2 border-2 transition cursor-pointer bg-green-50 border-green-500 text-green-950 hover:bg-green-100';
         label.textContent = t().speakerOn;
         icon.innerHTML = `<svg class="w-5 h-5 text-[#15803D]" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" /></svg>`;
+      }
+    }
+
+    function toggleMute() {
+      isMuted = !isMuted;
+      persistState();
+      applyMuteButtonVisuals();
+      if (isMuted) {
+        showToast(t().speakerMuted);
+      } else {
         speak(t().greeting);
       }
     }
 
-    // 7. LANGUAGE SWITCHING (UPDATES ALL UI, CHIPS, CATALOG & SPEECH LOCALE)
-    function changeLanguage(langCode) {
-      currentLang = langCode;
-      document.documentElement.lang = langCode;
+    // 7. LANGUAGE SWITCHING
+    function applyStaticTranslations() {
       const strings = t();
-
+      document.documentElement.lang = currentLang;
+      document.getElementById('languageSelect').value = currentLang;
       document.getElementById('uiAppSubtitle').textContent = strings.subtitle;
       document.getElementById('uiGuardrailPill').textContent = strings.guardrailPill;
-      document.getElementById('uiMuteLabel').textContent = isMuted ? strings.speakerMuted : strings.speakerOn;
       document.getElementById('uiStateBadge').textContent = strings.stateReady;
       document.getElementById('uiReplayBtn').textContent = strings.replayBtn;
       document.getElementById('uiAssistantHeader').textContent = strings.assistantHeader;
@@ -1713,30 +1929,38 @@
       document.getElementById('uiBannerOpenBtn').textContent = strings.bannerOpenBtn;
       document.getElementById('uiBannerResetBtn').textContent = strings.bannerResetBtn;
 
+      applyMuteButtonVisuals();
       renderQuickChips();
       renderComparisonCards();
       renderCatalogShelf();
       renderCartPanel();
-      speak(strings.greeting);
+    }
+
+    function changeLanguage(langCode) {
+      currentLang = langCode;
+      persistState();
+      applyStaticTranslations();
+      speak(t().greeting);
     }
 
     function renderQuickChips() {
       const container = document.getElementById('quickChipsContainer');
-      container.innerHTML = t()
-        .chips.map((chip, idx) => {
-          const isStop = idx === t().chips.length - 1;
+      const chips = t().chips;
+      container.innerHTML = chips
+        .map((chip, idx) => {
+          const isStop = idx === chips.length - 1;
           const styleClass = isStop
             ? 'bg-rose-50 hover:bg-rose-100 text-rose-900 border-rose-300'
-            : idx === 2 || idx === 3
-            ? 'bg-amber-50 hover:bg-amber-100 text-amber-950 border-amber-300'
-            : 'bg-green-50 hover:bg-green-100 text-green-950 border-green-300';
+            : idx === 1 || idx === 2
+            ? 'bg-green-50 hover:bg-green-100 text-green-950 border-green-300'
+            : 'bg-amber-50 hover:bg-amber-100 text-amber-950 border-amber-300';
 
           return `<button type="button" onclick='handleUserCommand(${JSON.stringify(chip.cmd)})' class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border cursor-pointer transition ${styleClass}">“${chip.label}”</button>`;
         })
         .join('');
     }
 
-    // 8. REAL ONE-TAP PLATFORM OPEN (APP DEEP LINK + WEB STORE FALLBACK)
+    // 8. REAL ONE-TAP PLATFORM OPEN (APP DEEP LINK + WEB SEARCH FALLBACK)
     function openRealPlatform(platformId, prod = activeProduct) {
       const plat = PLATFORMS[platformId];
       if (!plat) return;
@@ -1781,10 +2005,11 @@
       return cart.reduce((sum, item) => sum + item.price * item.qty, 0);
     }
 
-    function addItemToCart(productId, platformId, silent = false) {
+    function addItemToCart(productId, platformId, qtyToAdd = 1, silent = false) {
       const prod = CATALOG.find((item) => item.id === productId);
       if (!prod) return;
 
+      const safeQty = Math.max(1, Math.round(Number(qtyToAdd) || 1));
       const offer = prod.offers[platformId];
       const plat = PLATFORMS[platformId];
       const existingIndex = cart.findIndex(
@@ -1795,7 +2020,7 @@
       const dupText = document.getElementById('duplicateBannerText');
 
       if (existingIndex > -1) {
-        cart[existingIndex].qty += 1;
+        cart[existingIndex].qty += safeQty;
         dupText.textContent = `${getProductName(prod)} (${plat.name}) — ${cart[existingIndex].qty}×`;
         dupBanner.classList.remove('hidden');
       } else {
@@ -1804,24 +2029,55 @@
           platformId: plat.id,
           price: offer.price,
           mins: offer.mins,
-          qty: 1,
+          qty: safeQty,
           isMedicine: prod.isMedicine
         });
         dupBanner.classList.add('hidden');
       }
 
       adminApproved = false;
+      persistState();
       renderCartPanel();
 
       if (!silent) {
+        const currentQty = existingIndex > -1 ? cart[existingIndex].qty : safeQty;
         const total = calculateCartTotal();
         document.getElementById('uiStateBadge').textContent = t().stateAdded;
         const msg =
           currentLang === 'en'
-            ? `Added ${getProductName(prod)} from ${plat.name} at ₹${offer.price} to your family cart. Total is ₹${total}.`
-            : `${plat.name}: ${getProductName(prod)} — ₹${offer.price} (₹${total})`;
+            ? `Added ${safeQty} ${getProductName(prod)} from ${plat.name} at ₹${offer.price} each to your family cart. Total cart value is ₹${total}.`
+            : `${plat.name}: ${getProductName(prod)} (${currentQty}×) — ₹${total}`;
         speak(msg);
       }
+    }
+
+    function removeItemFromCartByProduct(productId, silent = false) {
+      const prod = CATALOG.find((item) => item.id === productId);
+      const idx = cart.findIndex((c) => c.productId === productId);
+
+      if (idx === -1) {
+        if (!silent) {
+          speak(t().msgItemNotInCart);
+        }
+        return false;
+      }
+
+      cart.splice(idx, 1);
+      adminApproved = false;
+      document.getElementById('duplicateBanner').classList.add('hidden');
+      persistState();
+      renderCartPanel();
+
+      if (!silent && prod) {
+        const total = calculateCartTotal();
+        document.getElementById('uiStateBadge').textContent = t().stateRemoved;
+        const msg =
+          currentLang === 'en'
+            ? `Removed ${getProductName(prod)} from your family cart. New total is ₹${total}.`
+            : `${getProductName(prod)} — ₹${total}`;
+        speak(msg);
+      }
+      return true;
     }
 
     function changeItemQty(index, delta) {
@@ -1832,6 +2088,7 @@
       }
       adminApproved = false;
       document.getElementById('duplicateBanner').classList.add('hidden');
+      persistState();
       renderCartPanel();
     }
 
@@ -1839,6 +2096,7 @@
       cart = [];
       adminApproved = false;
       document.getElementById('duplicateBanner').classList.add('hidden');
+      persistState();
       renderCartPanel();
       document.getElementById('uiStateBadge').textContent = t().stateReady;
       speak(t().msgCartCleared);
@@ -1846,6 +2104,7 @@
 
     function approveAsFamilyAdmin() {
       adminApproved = true;
+      persistState();
       renderCartPanel();
       showToast(t().approveAdminBtn);
       speak(t().msgApproved);
@@ -1894,12 +2153,50 @@
       document.getElementById('uiStateBadge').textContent = t().stateReady;
     }
 
-    // 10. MULTILINGUAL COMMAND PARSER
+    // 10. MULTILINGUAL VOICE COMMAND PARSER (ADD, REMOVE, CLEAR, COMPARE, OPEN, CONFIRM)
     function matchProductsFromCommand(text) {
       const lower = text.toLowerCase();
       return CATALOG.filter((prod) =>
-        prod.keywords.some((kw) => lower.includes(kw.toLowerCase()))
+        prod.keywords.some((kw) => lower.includes(kw.toLowerCase()) || text.includes(kw))
       );
+    }
+
+    function extractRequestedQty(text, matchedProd) {
+      // Strip unit weight of the matched item (e.g., "5 kilo") so "5 kilo wheat flour" defaults to 1 pack unless user says "2 wheat flour"
+      const unitPattern = /\b\d+(?:\.\d+)?\s*(kg|kilo|किलो|g|gm|gram|ग्राम|l|litre|liter|लीटर|ml)\b/gi;
+      const cleaned = text.replace(unitPattern, ' ');
+
+      const devanagariMap = {
+        '०': '0',
+        '१': '1',
+        '२': '2',
+        '३': '3',
+        '४': '4',
+        '५': '5',
+        '६': '6',
+        '७': '7',
+        '८': '8',
+        '९': '9'
+      };
+      const normalized = cleaned.replace(/[०-९]/g, (d) => devanagariMap[d]);
+      const numMatch = normalized.match(/\b([1-9])\b/);
+      if (numMatch) {
+        return parseInt(numMatch[1], 10);
+      }
+
+      const wordQty = [
+        { rx: /\b(one|ek|एक|एकम|ഒന്ന്|ఒకటి|ಒಂದು)\b/i, val: 1 },
+        { rx: /\b(two|do|दो|दोन|બે|দুই|இரண்டு|రెండు|ಎರಡು|രണ്ട്|ਦੋ)\b/i, val: 2 },
+        { rx: /\b(three|teen|तीन|ત્રણ|তিন|மூன்று|మూడు|ಮೂರು|മൂന്ന്|ਤਿੰਨ)\b/i, val: 3 },
+        { rx: /\b(four|chaar|चार|ચાર|চার|நான்கு|నాలుగు|ನಾಲ್ಕು|നാല്|ਚਾਰ)\b/i, val: 4 },
+        { rx: /\b(five|paanch|पांच|પાંચ|পাঁচ|ஐந்து|ಐದು|ಐದು|അഞ്ച്|ਪੰਜ)\b/i, val: 5 }
+      ];
+
+      for (const entry of wordQty) {
+        if (entry.rx.test(cleaned)) return entry.val;
+      }
+
+      return matchedProd ? 1 : 1;
     }
 
     function handleUserCommand(rawCmd) {
@@ -1915,6 +2212,21 @@
         stopMicVisuals();
         document.getElementById('uiStateBadge').textContent = t().stateReady;
         speak(t().msgStopped);
+        return;
+      }
+
+      // Clear Full Cart via Voice
+      if (/(clear\s*cart|cart\s*clear|कार्ट\s*(साफ|खाली)|கூடை\s*காலி|కార్ట్\s*ఖాళీ)/i.test(lower)) {
+        clearCart();
+        return;
+      }
+
+      // Remove Item via Voice (e.g., "remove milk", "दूध हटा दो", "doodh hata do")
+      const removeIntent = /(remove|delete|hata|hatao|हटा|निकाल|काढ|દૂર|সরা|நீக்க|తొలగించండి|ತೆಗೆದುಹಾಕಿ|നീക്കം|ਹਟਾਓ)/i.test(lower);
+      const matched = matchProductsFromCommand(lower);
+
+      if (removeIntent && matched.length > 0) {
+        removeItemFromCartByProduct(matched[0].id, false);
         return;
       }
 
@@ -1952,17 +2264,21 @@
         return;
       }
 
-      // Match Everyday Household Products
-      const matched = matchProductsFromCommand(lower);
+      // Add or Compare Matched Products
       if (matched.length > 0) {
-        const wantsAdd = /(add|जोड़|जोडा|ઉમેરો|যোগ|சேர்|చేర్చండి|ಸೇರಿಸಿ|ചേർക്കുക|ਜੋੜੋ)/i.test(lower);
+        const wantsAdd =
+          /(add|cart|जोड़|जोडा|जोड़ो|डाल|मंगवा|mangwa|daal|jod|उमरो|ઉમેરો|যোগ|சேர்|చేర్చండి|ಸೇರಿಸಿ|ചേർക്കുക|ਜੋੜੋ)/i.test(
+            lower
+          ) && !removeIntent;
 
         if (wantsAdd && matched.length > 1) {
           matched.forEach((p) => {
             const best = rankOffers(p)[0];
-            addItemToCart(p.id, best.platformId, true);
+            const q = extractRequestedQty(cmd, p);
+            addItemToCart(p.id, best.platformId, q, true);
           });
           activeProduct = matched[matched.length - 1];
+          persistState();
           renderComparisonCards();
           const total = calculateCartTotal();
           document.getElementById('uiStateBadge').textContent = t().stateAdded;
@@ -1973,12 +2289,14 @@
 
         const prod = matched[0];
         activeProduct = prod;
+        persistState();
         renderComparisonCards();
         const ranked = rankOffers(prod);
         const best = ranked[0];
 
         if (wantsAdd) {
-          addItemToCart(prod.id, best.platformId, false);
+          const q = extractRequestedQty(cmd, prod);
+          addItemToCart(prod.id, best.platformId, q, false);
           return;
         }
 
@@ -1992,7 +2310,6 @@
         return;
       }
 
-      // Unclear Fallback
       speak(t().msgUnclear);
     }
 
@@ -2009,7 +2326,9 @@
     function toggleMicrophone() {
       if (isListening) {
         if (recognition) {
-          try { recognition.stop(); } catch (e) {}
+          try {
+            recognition.stop();
+          } catch (e) {}
         }
         stopMicVisuals();
         return;
@@ -2130,9 +2449,7 @@
 
           return `
             <div class="relative rounded-2xl p-4 border-2 soft-card-hover flex flex-col justify-between ${
-              isBest
-                ? 'bg-green-50/60 border-[#15803D]'
-                : 'bg-[#FAF8F4] border-stone-200'
+              isBest ? 'bg-green-50/60 border-[#15803D]' : 'bg-[#FAF8F4] border-stone-200'
             }">
               ${
                 isBest
@@ -2166,7 +2483,7 @@
               <div class="mt-4 grid grid-cols-2 gap-2">
                 <button
                   type="button"
-                  onclick="addItemToCart('${activeProduct.id}', '${offer.platformId}')"
+                  onclick="addItemToCart('${activeProduct.id}', '${offer.platformId}', 1)"
                   class="py-2.5 px-2.5 rounded-xl font-extrabold text-xs sm:text-sm cursor-pointer transition ${
                     isBest
                       ? 'bg-[#15803D] hover:bg-[#166534] text-white'
@@ -2285,7 +2602,6 @@
           .join('');
       }
 
-      // Guardrail Check (> ₹1,000 or Fever Medicine)
       const hasMed = cart.some((c) => c.isMedicine);
       const needsApproval = cart.length > 0 && (total > 1000 || hasMed);
       const guardrailCard = document.getElementById('approvalGuardrailCard');
@@ -2307,9 +2623,8 @@
         window.speechSynthesis.getVoices();
         window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
       }
-      renderQuickChips();
-      renderComparisonCards();
-      renderCartPanel();
+      restoreState();
+      applyStaticTranslations();
     });
   </script>
 </body>
